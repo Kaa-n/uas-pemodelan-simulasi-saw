@@ -1,0 +1,5 @@
+Criterion,Label,Type,Pearson_r,Abs_r,p_value,Weight
+Forecast_Sales,Proyeksi Penjualan (C1),benefit,0.4063,0.4063,0.1056,0.2716
+Mean_Profit,Rata-rata Profit (C2),benefit,0.5998,0.5998,0.0109,0.4009
+Total_Quantity,Total Kuantitas (C3),benefit,0.4203,0.4203,0.093,0.2809
+Mean_Discount,Rata-rata Diskon (C4),cost,-0.0697,0.0697,0.7904,0.0466

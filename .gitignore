@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.pytest_cache/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Outputs (uncomment if you want to ignore generated outputs, keep tracked for UAS submission)
+# outputs/tables/*
+# outputs/figures/*
