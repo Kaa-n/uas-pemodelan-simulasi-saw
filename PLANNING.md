@@ -154,7 +154,7 @@ Struktur 5 modul teknis pada proyek ini dipetakan secara **1-ke-1 (*one-to-one*)
 ## 8. Kerangka Laporan PDF (OASE)
 * **Halaman Sampul** (Logo UNUD, Identitas MK, Nama & NIM 5 Anggota Tim).
 * **Bab 1: Pendahuluan** — *(PIC: Anggota 1)*
-* **Bab 2: Landasan Teori** — *(PIC: Anggota 2, 3, 4 sesuai sub-bab metode masing-masing)*
+* **Bab 2: Landasan Teori & Perhitungan Matematis** — *(PIC: Anggota 2, 3, 4 sesuai sub-bab metode masing-masing)*
 * **Bab 3: Metodologi & Perancangan Model** — *(PIC: Anggota 1, 2, 3, 4 sesuai tahapan pipeline)*
 * **Bab 4: Hasil Implementasi & Simulasi** — *(PIC: Anggota 2, 3, 4, 5)*
 * **Bab 5: Penutup** — *(PIC: Anggota 5)*

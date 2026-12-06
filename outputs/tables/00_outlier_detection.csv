@@ -1,0 +1,5 @@
+Variable,Q1,Q3,IQR,Lower_Bound,Upper_Bound,Outlier_Low_Count,Outlier_High_Count,Total_Outliers,Outlier_Pct
+Sales,17.28,209.94,192.66,-271.71,498.93,0,1167,1167,11.68
+Quantity,2.0,5.0,3.0,-2.5,9.5,0,170,170,1.7
+Discount,0.0,0.2,0.2,-0.3,0.5,0,856,856,8.57
+Profit,1.73,29.36,27.64,-39.72,70.82,604,1277,1881,18.82

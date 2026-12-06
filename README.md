@@ -6,25 +6,32 @@ Proyek Ujian Akhir Semester (UAS) Mata Kuliah **Pemodelan dan Simulasi** — Pro
 ## Pembagian Tugas Tim (5 Anggota)
 | Anggota | Modul Kode | Tanggung Jawab Utama |
 | :--- | :--- | :--- |
-| **Anggota 1** | `src/preprocessing.py` | Pembersihan data, validasi 48 periode bulanan, agregasi matriks 17 Sub-Category |
-| **Anggota 2** | `src/forecasting.py` | Pemodelan runtun waktu (*Single Exponential Smoothing* & *Holt Linear*), evaluasi RMSE/MAE/sMAPE |
-| **Anggota 3** | `src/correlation_weighting.py` | Uji korelasi Pearson terhadap `Total_Profit` dan normalisasi bobot objektif kriteria |
-| **Anggota 4** | `src/saw_ranking.py` | Normalisasi matriks *benefit/cost* dan perhitungan skor preferensi SAW ($V_i$) |
-| **Anggota 5** | `src/simulation.py` | Simulasi skenario *what-if* (variasi $\alpha$ & pergeseran bobot $\pm 15\%$) serta visualisasi grafik |
+| **Anggota 1** | `src/config.py`, `src/preprocessing.py` | Audit dataset (statistik deskriptif & outlier IQR), validasi matriks 17 Sub-Category × 48 bulan (`2014-01` s.d. `2017-12`), agregasi fitur |
+| **Anggota 2** | `src/forecasting.py` | Evaluasi *out-of-sample* (36 bulan train / 12 bulan test) untuk SES, Holt Linear, & Holt-Winters Seasonal, metrik RMSE/MAE/sMAPE, & grafik proyeksi |
+| **Anggota 3** | `src/correlation_weighting.py` | Korelasi Pearson & Spearman terhadap `Total_Sales`, matriks korelasi antar-kriteria & VIF, serta normalisasi bobot objektif ($\sum W_j = 1{,}0$) |
+| **Anggota 4** | `src/saw_ranking.py` | Normalisasi SAW (*Benefit/Cost*) dengan pergeseran linier aman untuk margin negatif, skor preferensi $V_i$, & perbandingan *Equal Weights* |
+| **Anggota 5** | `src/simulation.py`, `main.py`, `tests/test_pipeline.py` | Integrasi pipeline, simulasi *what-if* (Skenario A: $\alpha$, Skenario B: bobot $\pm 15\%$ & mode kebijakan, Skenario C: diskon $-25\%$), grafik 300 DPI, & *unit tests* |
+
+## Struktur Luaran Utama
+* `data/processed/` — 5 dataset terproses (`monthly_sales_by_subcategory.csv`, `subcategory_summary_features.csv`, `forecast_results.csv`, `correlation_weights.csv`, `saw_ranking_baseline.csv`).
+* `outputs/tables/` — 13 tabel analisis siap kutip (`00_*` s.d. `07_*`).
+* `outputs/figures/` — 8 grafik beresolusi 300 DPI (`01_*` s.d. `05_*`).
+* `report/` — Laporan akademik lengkap (`LAPORAN_UAS.md`) dan panduan pembagian tim (`HANDOVER_ANGGOTA.md`).
 
 ## Cara Menjalankan di Terminal
 ```bash
 # 1. Buat & aktifkan virtual environment
-python -m venv venv
-source venv/bin/activate        # macOS/Linux
-# venv\Scripts\activate       # Windows
+python -m venv .venv
+# source .venv/bin/activate        # macOS/Linux
+# .venv\Scripts\activate           # Windows
 
 # 2. Install dependensi
 pip install -r requirements.txt
 
-# 3. Jalankan seluruh pipeline
+# 3. Jalankan seluruh pipeline end-to-end
 python main.py
 
-# 4. Jalankan unit test
-pytest
+# 4. Jalankan seluruh unit test (12 test)
+python -m unittest discover -s tests -v
+pytest -v
 ```
