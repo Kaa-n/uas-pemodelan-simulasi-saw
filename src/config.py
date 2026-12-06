@@ -32,8 +32,3 @@ CORRELATION_TARGET = "Total_Profit"
 # Simulation Parameters (Tahap 4 - Anggota 5)
 SIMULATION_ALPHA_VALUES = [0.2, 0.5, 0.8]
 WEIGHT_SHIFT_DELTA = 0.15        # Skenario pergeseran bobot +/- 15%
-
-FIGURE_DPI = 300
-SEASONAL_PERIODS = 12
-SES_INIT_WINDOW = 3
-SMAPE_EPSILON = 1e-9
