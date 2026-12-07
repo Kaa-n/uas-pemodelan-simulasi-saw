@@ -7,4 +7,4 @@ Skenario B: Reduce_TopCrit_-15%,0.8701,6e-06,2.0,4,Paper,False,3/5
 Skenario B: Mode_Ekspansi_Volume,0.8554,1.2e-05,2.24,4,Binders,True,4/5
 Skenario B: Mode_Efisiensi_Margin,0.8627,8e-06,1.88,6,Paper,False,3/5
 Skenario C1: Diskon -25% (Ceteris Paribus),0.9779,0.0,0.59,2,Binders,True,5/5
-Skenario C2: Diskon -25% + Pemulihan Margin,0.9755,0.0,0.59,3,Binders,True,5/5
+Skenario C2: Diskon -25% + Pemulihan Margin,0.9706,0.0,0.71,3,Binders,True,5/5

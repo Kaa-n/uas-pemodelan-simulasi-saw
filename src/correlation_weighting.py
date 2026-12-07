@@ -104,6 +104,29 @@ def plot_correlation_heatmap(
     return save_path
 
 
+def _plot_correlation_weights(weights_df: pd.DataFrame) -> Path:
+    """Menyimpan grafik bobot objektif hasil normalisasi |Pearson r|."""
+    FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+    save_path = FIGURES_DIR / "02_correlation_weights.png"
+    plot_df = weights_df.sort_values("Weight", ascending=True)
+
+    fig, ax = plt.subplots(figsize=(9, 5.5))
+    bars = ax.barh(
+        plot_df["Label"],
+        plot_df["Weight"],
+        color=sns.color_palette("colorblind", len(plot_df)),
+    )
+    ax.bar_label(bars, fmt="%.4f", padding=4)
+    ax.set_xlabel("Bobot Objektif (W)")
+    ax.set_ylabel("Kriteria")
+    ax.set_title("Bobot Kriteria dari Korelasi Pearson terhadap Total Sales")
+    ax.grid(axis="x", linestyle="--", alpha=0.35)
+    fig.tight_layout()
+    fig.savefig(save_path, dpi=FIGURE_DPI)
+    plt.close(fig)
+    return save_path
+
+
 def compute_correlation_weights(
     decision_df: pd.DataFrame, save_outputs: bool = True
 ) -> pd.DataFrame:
@@ -169,6 +192,7 @@ def compute_correlation_weights(
         weights_df.to_csv(TABLES_DIR / "02_correlation_weights.csv", index=False)
         weights_df.to_csv(PROCESSED_DIR / "correlation_weights.csv", index=False)
         corr_matrix.to_csv(TABLES_DIR / "02b_inter_criteria_correlation.csv")
+        _plot_correlation_weights(weights_df)
 
         vif_df = pd.DataFrame(
             [{"Criterion": k, "VIF": v} for k, v in mc_report["vif"].items()]
