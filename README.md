@@ -35,3 +35,24 @@ python main.py
 python -m unittest discover -s tests -v
 pytest -v
 ```
+
+## GUI Interaktif Streamlit
+
+Jalankan dari folder utama proyek setelah memasang dependensi:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+```
+
+Buka http://localhost:8501. GUI menyediakan ringkasan penjualan, evaluasi
+peramalan per produk, rincian korelasi dan perhitungan SAW, serta simulasi
+alpha SES, bobot manual/rata, dan pengurangan diskon dengan opsi dampak margin.
+Grafik mendukung hover/zoom dan tabel hasil dapat diunduh sebagai CSV.
+
+Analisis dihitung dari dataset mentah dan disimpan dalam cache. Gunakan
+**Hitung ulang analisis** untuk menyegarkan hasil. Skenario GUI tidak menimpa
+CSV/grafik pipeline; `python main.py` tetap digunakan untuk menghasilkan
+seluruh artefak laporan. Periode proyeksi adalah Januari 2018, berdasarkan
+riwayat Januari 2014–Desember 2017. Simulasi margin mengasumsikan volume dan
+biaya tetap. Bobot baseline tidak dihitung ulang ketika alpha/diskon berubah.

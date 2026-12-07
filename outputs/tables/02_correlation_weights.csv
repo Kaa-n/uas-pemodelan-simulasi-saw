@@ -1,5 +1,5 @@
 Criterion,Label,Type,Pearson_r,P_Value,Abs_r,Spearman_rho,Spearman_p,Weight
-Forecast_Sales,Proyeksi Penjualan (C1),benefit,0.8241,0.0,0.8241,0.8995,0.0,0.4029
-Profit_Margin,Margin Profit (C2),benefit,-0.4859,0.048,0.4859,-0.5784,0.015,0.2375
-Total_Quantity,Total Kuantitas (C3),benefit,0.2554,0.3224,0.2554,0.2426,0.348,0.1249
-Avg_Discount,Rata-rata Diskon (C4),cost,0.4801,0.0511,0.4801,0.5074,0.0376,0.2347
+Forecast_Sales,Proyeksi Penjualan (C1),benefit,0.7905,0.0002,0.7905,0.8725,0.0,0.393
+Profit_Margin,Margin Profit (C2),benefit,-0.4859,0.048,0.4859,-0.5784,0.015,0.2415
+Total_Quantity,Total Kuantitas (C3),benefit,0.2554,0.3224,0.2554,0.2426,0.348,0.1269
+Avg_Discount,Rata-rata Diskon (C4),cost,0.4801,0.0511,0.4801,0.5074,0.0376,0.2386
