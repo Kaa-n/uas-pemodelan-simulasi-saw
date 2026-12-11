@@ -1,6 +1,6 @@
 ,Forecast_Sales,Profit_Margin,Total_Quantity,Avg_Discount,Total_Sales
-Forecast_Sales,1.0,-0.4865,0.182,0.7445,0.7905
-Profit_Margin,-0.4865,1.0,0.1348,-0.5188,-0.4859
-Total_Quantity,0.182,0.1348,1.0,0.1153,0.2554
-Avg_Discount,0.7445,-0.5188,0.1153,1.0,0.4801
-Total_Sales,0.7905,-0.4859,0.2554,0.4801,1.0
+Forecast_Sales,1.0,-0.5551,0.2385,0.777,0.8241
+Profit_Margin,-0.5551,1.0,0.1348,-0.5188,-0.4859
+Total_Quantity,0.2385,0.1348,1.0,0.1153,0.2554
+Avg_Discount,0.777,-0.5188,0.1153,1.0,0.4801
+Total_Sales,0.8241,-0.4859,0.2554,0.4801,1.0
